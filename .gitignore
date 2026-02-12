@@ -1,0 +1,58 @@
+# Keil MDK-ARM 编译输出文件
+*.o
+*.obj
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.htm
+*.lnp
+*.sct
+*.dep
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvopt
+*.bak
+*.iex
+*.hex
+*.bin
+*.elf
+
+# Keil 构建目录
+Objects/
+Listings/
+RTE/
+DebugConfig/
+
+# 编译器临时文件
+*.tmp
+*.temp
+*.__i
+*._ia
+
+# 调试文件
+*.ini
+JLinkLog.txt
+JLinkSettings.ini
+
+# IDE 配置文件（个人设置）
+*.uvguix
+*.uvgui
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器临时文件
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Git 相关
+*.orig
+*.rej
